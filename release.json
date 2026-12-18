@@ -1,0 +1,5 @@
+{
+  "version": "4.6",
+  "sha256": "3fe1b8d544a65ac5297f9f84875a1c3f96989b901758b7a85afdf881fad628fa",
+  "notes": "## Mau Mau 4.6\n\n- Beenden-Dialog im Mau-Mau-Design.\n- Option „Nach Updates suchen“ und Hinweis bei neuem Android-Release.\n- WLAN, Online-Lobby, Spielverlauf und Mau Mau / UNO bleiben verfügbar.\n\nDie öffentliche APK nutzt den mitgelieferten Night-Table-Soundtrack."
+}
